@@ -32,6 +32,17 @@
       ],
       "license": "CC-BY-4.0",
       "publishedAt": "2026-12-03T08:23:44.000Z"
+    },
+    {
+      "versiontype": "first_edition",
+      "title": "Language acquisition",
+      "authors": [
+        {
+          "name": "Luca Cilibrasi"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "publishedAt": "2026-12-03T08:26:19.000Z"
     }
   ]
 }
